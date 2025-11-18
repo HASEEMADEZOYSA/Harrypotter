@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Justin Bieber — Fan Site</title>
+  <meta name="description" content="Justin Bieberのファンサイト — プロフィール、作品、タイムライン、コンタクト情報">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><a href="index.html">Justin Bieber</a></div>
+      <nav>
+        <a href="index.html" class="current">Home</a>
+        <a href="biography.html">Biography</a>
+        <a href="works.html">Works</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <p class="kicker">Official Fan Site • 非公式テンプレート</p>
+        <h1>Justin Bieber（ジャスティン・ビーバー）</h1>
+        <p class="lead">カナダ出身のシンガー。ポップとR&Bを融合した楽曲で世界的に人気。</p>
+        <p>
+          <a class="cta" href="#highlights">まず読む</a>
+          <a class="cta" href="works.html">作品へ</a>
+        </p>
+      </div>
+      <div>
+        <img src="images/background.jpeg" alt="Justin Bieber">
+      </div>
+    </section>
+
+    <section id="highlights" class="section">
+      <h2>Highlights / 推しポイント</h2>
+      <p class="sub">Justin Bieber の魅力を簡単に。</p>
+      <div class="grid">
+        <article class="card">
+          <img src="images/justin-portrait.jpg" alt="Artist">
+          <div class="p">
+            <h3>歌唱力</h3>
+            <p>幅広いレンジと表現力を持つ歌声が魅力。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/album1.jpg" alt="Album">
+          <div class="p">
+            <h3>代表作</h3>
+            <p>Purpose, Justice など多くのヒット作。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/album2.jpg" alt="Awards">
+          <div class="p">
+            <h3>実績</h3>
+            <p>グラミー賞受賞、YouTubeでの高再生数。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="links" class="section">
+      <h2>Quick Links / すぐ見る</h2>
+      <p class="sub">主要ページへ。</p>
+      <p style="text-align:center;">
+        <a class="btn" href="biography.html">Biography</a>
+        <a class="btn" href="works.html">Works</a>
+        <a class="btn" href="timeline.html">Timeline</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>問い合わせ</strong>：SNSでファンレター受付中</p>
+      <p class="muted">© <span id="year">2025</span> Justin Bieber Fan (demo)</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
